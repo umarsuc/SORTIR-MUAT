@@ -164,7 +164,7 @@ if(!groups.length){alert('Belum ada data');return}
 const d=[['Judul kelompok','Marking','Panjang awal','Panjang revisi','Jumlah','Keterangan']];
 groups.forEach(g=>g.rows.forEach(r=>d.push([g.title,g.marking,fmt(r.from),isSpecial(r.to)?r.to:fmt(r.to),r.qty,r.note])));
 const blob=buildXlsx(d),url=URL.createObjectURL(blob),a=document.createElement('a');
-a.href=url;a.download='counter-sortir-uPVC.xlsx';a.click();URL.revokeObjectURL(url);
+a.href=url;a.download='Tugas Negoro Nyortir Muat.xlsx';a.click();URL.revokeObjectURL(url);
 };
 document.getElementById('clear').onclick=()=>{if(confirm('Hapus seluruh data sesi?')){groups.length=0;draw()}};
 draw();
